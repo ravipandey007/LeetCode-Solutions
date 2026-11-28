@@ -1,72 +1,56 @@
-import java.util.*;
-
+//Approach (Greedily Pick "2 copy" items ensuring price < 2*cheapest_price)
+//T.C : O(nlogn)
+//S.C : O(n)
 class Solution {
     public int maximumSaleItems(int[][] items, int budget) {
-        int n = items.length;
+        int n = items.length; 
 
-        // Step 1: Find minimum price and maximum factor
-        int minPrice = Integer.MAX_VALUE;
-        int maxFactor = 0;
+        //count of each factor in items
+        int[] freq = new int[n+1];
+        int cheapestPrice = Integer.MAX_VALUE;
+        for(int[] vec : items){
+            int f = vec[0];
+            int p = vec[1];
 
-        for (int[] item : items) {
-            minPrice = Math.min(minPrice, item[1]);
-            maxFactor = Math.max(maxFactor, item[0]);
+            freq[f]++;
+            cheapestPrice = Math.min(cheapestPrice, p);
         }
 
-        // Step 2: Count how many items have each factor
-        int[] freq = new int[maxFactor + 1];
-
-        for (int[] item : items) {
-            freq[item[0]]++;
+        //factorSum[f] = how many items have a factor that is multiple of f(including f itself)
+        int[] factorSum = new int[n+1]; // f-> f, 2f, 3f....
+        for(int f = 1; f <= n; f++){
+            for(int k = f; k <= n; k+= f){
+                factorSum[f] += freq[k];
+            }
         }
 
-        // Step 3: Calculate gain for each factor using multiples
-        int[] gain = new int[maxFactor + 1];
+        // Store items which can give "2 copy" but ensure that its price < 2*cheapestPrice
+        // Later we sort on the basis of price - cheapest first
+        List<int[]> units = new ArrayList<>();
+        for(int[] vec : items){
+            int f = vec[0];
+            int p = vec[1];
 
-        for (int f = 1; f <= maxFactor; f++) {
-            int count = 0;
+            int cnt = factorSum[f] - 1;     //exclude the item itself
 
-            for (int multiple = f; multiple <= maxFactor; multiple += f) {
-                count += freq[multiple];
+            if(cnt > 0 && p < 2L * cheapestPrice)
+                units.add(new int[]{p, cnt});
             }
 
-            gain[f] = count - 1;
-        }
+            units.sort((a , b)-> Integer.compare(a[0], b[0]));
 
-        // Step 4: Sort items by price
-        Arrays.sort(items, (a, b) -> Integer.compare(a[1], b[1]));
+            int result = 0;
 
-        long remaining = budget;
-        long ans = 0;
+            for(int[] unit : units){
+                int price = unit[0];
+                int factorCount = unit[1];
 
-        // Step 5: Buy profitable value-2 copies greedily
-        for (int[] item : items) {
-            int factor = item[0];
-            int price = item[1];
-
-            // Buying 2 items for price >= 2 * minPrice
-            // is no better than buying single items.
-            if ((long) price >= 2L * minPrice) {
-                break;
+                int k = Math.min(factorCount, budget/price);
+                budget -= k * price;
+                result += 2 * k;        //each item creates "2 copy" for us
             }
+            result += budget/cheapestPrice;     //buy cheapest one with remaining budget
 
-            if (gain[factor] <= 0) {
-                continue;
-            }
-
-            // Maximum bonus copies available for this item type
-            long take = Math.min(
-                (long) gain[factor],
-                remaining / price
-            );
-
-            ans += take * 2;
-            remaining -= take * price;
+            return result; 
         }
-
-        // Step 6: Spend remaining budget on cheapest 1-value copies
-        ans += remaining / minPrice;
-
-        return (int) ans;
-    }
 }
