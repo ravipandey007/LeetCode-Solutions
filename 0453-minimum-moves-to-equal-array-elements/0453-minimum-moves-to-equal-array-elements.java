@@ -1,13 +1,15 @@
 class Solution {
     public int minMoves(int[] nums) {
-        int min = nums[0];
-        int sum = 0;
-        for (int num : nums) {
-            if (num < min) {
-                min = num;
-            }
-            sum += num;
+        int n = nums.length;
+        int ans = 0; 
+        int min = Integer.MAX_VALUE;
+        for(int i = 0; i < n; i++){
+            min = Math.min(min, nums[i]);
         }
-        return sum - (min * nums.length);
+        for(int i = 0; i < n; i++){
+            ans += (nums[i] - min);
+        }
+
+        return ans;
     }
 }
