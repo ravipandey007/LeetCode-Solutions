@@ -109,6 +109,7 @@
 | [0009-palindrome-number](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0048-rotate-image/) | Medium |
 | [0189-rotate-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
+| [0231-power-of-two](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0263-ugly-number](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0263-ugly-number/) | Easy |
 | [0264-ugly-number-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0264-ugly-number-ii/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -265,6 +266,7 @@
 | ------- | ------- |
 | [0136-single-number](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [0191-number-of-1-bits](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
+| [0231-power-of-two](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0338-counting-bits](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0338-counting-bits/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -563,4 +565,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
