@@ -52,6 +52,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1652-defuse-the-bomb](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -243,6 +244,7 @@
 | [0680-valid-palindrome-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0767-reorganize-string](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -282,6 +284,7 @@
 | [0680-valid-palindrome-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
