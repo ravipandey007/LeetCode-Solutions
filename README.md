@@ -56,6 +56,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -365,6 +366,7 @@
 | [0735-asteroid-collision](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0853-car-fleet/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Design
@@ -448,6 +450,7 @@
 | [0503-next-greater-element-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0853-car-fleet/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
