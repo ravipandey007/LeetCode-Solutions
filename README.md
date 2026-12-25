@@ -127,6 +127,7 @@
 | [0319-bulb-switcher](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -308,6 +309,7 @@
 | [0191-number-of-1-bits](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0338-counting-bits](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0338-counting-bits/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -475,6 +477,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -491,6 +494,7 @@
 | [0101-symmetric-tree](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1254-number-of-closed-islands/) | Medium |
