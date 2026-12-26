@@ -1,20 +1,11 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        // freq of ele:
-        HashMap<Integer, Integer> freq = new HashMap<>();
-        for(int num : bulbs){
-           freq.put(num, freq.getOrDefault(num, 0) + 1); 
-        }
+        boolean[] on = new boolean[101];
+        for (int b : bulbs) on[b] = !on[b];
 
         List<Integer> res = new ArrayList<>();
-        //
-        for(int key : freq.keySet()){
-            if(freq.get(key) % 2 != 0){
-                res.add(key);
-            }
-        }
-        Collections.sort(res);
-
+        for (int i = 1; i <= 100; i++)
+            if (on[i]) res.add(i);
         return res;
     }
 }
