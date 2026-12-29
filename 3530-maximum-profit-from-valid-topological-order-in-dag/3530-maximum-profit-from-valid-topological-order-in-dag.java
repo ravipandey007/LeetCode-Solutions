@@ -1,28 +1,46 @@
 class Solution {
+    private int n;
+    private int[] score, need, order, memo;
+
     public int maxProfit(int n, int[][] edges, int[] score) {
-        int[] need = new int[n];
+        this.n = n;
+        this.score = score;
+
+        need = new int[n];
         for (int[] e : edges)
             need[e[1]] |= 1 << e[0];
 
-        int full = (1 << n) - 1;
-        int[] dp = new int[1 << n];
-        Arrays.fill(dp, -1);
-        dp[0] = 0;
+        // node indices sorted by score, ascending
+        order = IntStream.range(0, n)
+                .boxed()
+                .sorted((a, b) -> score[a] - score[b])
+                .mapToInt(Integer::intValue)
+                .toArray();
 
-        for (int mask = 0; mask < full; mask++) {
-            if (dp[mask] < 0) continue;   // unreachable set
+        memo = new int[1 << n];
+        Arrays.fill(memo, -1);
+        return dfs(0);
+    }
 
-            int pos = Integer.bitCount(mask) + 1;
+    private int dfs(int mask) {
+        if (mask == (1 << n) - 1) return 0;
+        if (memo[mask] != -1) return memo[mask];
 
-            // visit only the unprocessed nodes
-            for (int rem = full & ~mask; rem != 0; rem &= rem - 1) {
-                int i = Integer.numberOfTrailingZeros(rem);
-                if ((mask & need[i]) != need[i]) continue;
+        int pos = Integer.bitCount(mask) + 1;
+        int best = 0;
+        boolean smallerBlocked = false;
 
-                int next = mask | (1 << i);
-                dp[next] = Math.max(dp[next], dp[mask] + score[i] * pos);
+        for (int i : order) {
+            if ((mask & (1 << i)) != 0) continue;
+
+            if ((mask & need[i]) != need[i]) {
+                smallerBlocked = true;
+                continue;
             }
+
+            best = Math.max(best, score[i] * pos + dfs(mask | (1 << i)));
+            if (!smallerBlocked) break;   // global minimum is free: take it
         }
-        return dp[full];
+        return memo[mask] = best;
     }
 }
