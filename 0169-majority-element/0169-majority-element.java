@@ -1,18 +1,14 @@
 class Solution {
     public int majorityElement(int[] nums) {
-       
-        
-        int freq = 0 , ans = 0;
+       int candi = 0;
+       int count = 0;
 
-        for(int i = 0 ; i < nums.length; i++){
-            if(freq == 0){
-                ans = nums[i];
-            }
-            if(ans == nums[i]){
-                freq++;
-            }
-            else freq--;
+       for(int x : nums){
+        if(count == 0){
+            candi = x;
         }
-        return ans;
+        count += (x == candi) ? 1 : -1;
+       }
+       return candi;
     }
 }
