@@ -197,6 +197,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -269,6 +270,7 @@
 | [0680-valid-palindrome-ii](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0767-reorganize-string](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/0767-reorganize-string/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ravipandey007/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
