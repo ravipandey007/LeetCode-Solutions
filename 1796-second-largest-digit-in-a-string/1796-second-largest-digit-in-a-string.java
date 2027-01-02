@@ -1,20 +1,20 @@
 class Solution {
-    public int secondHighest(String s) {
-        int highest = -1;
-        int secondHighest = -1;
+    public int secondHighest(String text) {
+       int largest = -1;
+        int runnerUp = -1;
 
-        for (int i = 0; i < s.length(); i++) {
-            char ch = s.charAt(i);
-            if (ch >= 'a' && ch <= 'z') continue;
+        for (int i = 0; i < text.length(); i++) {
+            char symbol = text.charAt(i);
+            if (symbol >= 'a' && symbol <= 'z') continue;
 
-            int digit = ch - '0';
-            if (digit > highest) {
-                secondHighest = highest;
-                highest = digit;
-            } else if (digit < highest && digit > secondHighest) {
-                secondHighest = digit;
+            int value = symbol - '0';
+            if (value > largest) {
+                runnerUp = largest;
+                largest = value;
+            } else if (value < largest && value > runnerUp) {
+                runnerUp = value;
             }
         }
-        return secondHighest;
+        return runnerUp;
     }
 }
